@@ -14,7 +14,7 @@ Chopin is smiling somewhere.
 
 Grok's take:
 
-![](C:\Users\MJW\Desktop\Chopin Release Pi5\chopin-grok-sm.jpg)
+![](chopin-grok-sm.jpg)
 
 ## Features
 

@@ -72,7 +72,7 @@ The velocity layers, subtle timing (rubato isn't directly in MIDI but implied by
 3. Create directories and download the Salamander Grand Piano
 
    ```
-   mkdir ~/soundfonts ~/music
+   mkdir ~/soundfonts ~/midi
    cd ~/soundfonts
    wget http://freepats.zenvoid.org/Piano/SalamanderGrandPiano/SalamanderGrandPianoV3+20161209_48khz24bit.tar.xz
    tar -xvf SalamanderGrandPianoV3+20161209_48khz24bit.tar.xz
@@ -93,19 +93,10 @@ The velocity layers, subtle timing (rubato isn't directly in MIDI but implied by
 5. Play a MIDI file
 
    ```
-   aplaymidi -p 128:0 ~/music/chopin_nocturne.mid
+   aplaymidi -p 128:0 ~/midi/frederic-chopin-nocturne-no20.mid
    ```
 
-6. Render to WAV (offline, faster than real-time)
-
-   ```
-   fluidsynth -ni -r 44100 -o synth.gain=1.5 \
-     ~/soundfonts/SalamanderGrandPiano-V3+20200602.sf2 \
-     ~/music/funeral_march.mid \
-     -f funeral_march.wav
-   ```
-
-7. You can also render to a .wav file directly and play it
+6. You can also render to a WAV file directly and play it. Optionally use `ffmpeg` to convert it to MP3
 
    ```
    fluidsynth -ni -r 44100 \`
@@ -122,7 +113,7 @@ The velocity layers, subtle timing (rubato isn't directly in MIDI but implied by
      `-o synth.chorus.level=4.0 \`
      `-o synth.chorus.speed=0.25 \`
      `-o synth.chorus.depth=8.0 \`
-     `~/soundfonts/SalamanderGrandPiano-V3.sf2 \`
+     `~/soundfonts/SalamanderGrandPiano-V3+20200602.sf2 \`
      `~/midi/frederic-chopin-nocturne-no20.mid \`
      `-F output.wav`
    
